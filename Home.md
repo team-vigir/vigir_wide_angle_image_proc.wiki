@@ -6,3 +6,11 @@ The packages are:
 
 The below images show a example of use on the BDI Atlas robot.
 
+Original fisheye image:
+
+![](https://github.com/team-vigir/vigir_wide_angle_image_proc/wiki/images/fisheye.png)
+
+
+Rectified simulated pinhole camera image:
+
+![](https://github.com/team-vigir/vigir_wide_angle_image_proc/wiki/images/fisheye_rect.png)
