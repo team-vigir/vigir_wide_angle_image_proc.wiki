@@ -11,6 +11,6 @@ Original fisheye image:
 ![](https://github.com/team-vigir/vigir_wide_angle_image_proc/wiki/images/fisheye.png)
 
 
-Rectified simulated pinhole camera image:
+Rectified simulated pinhole camera image looking down at the hand:
 
 ![](https://github.com/team-vigir/vigir_wide_angle_image_proc/wiki/images/fisheye_rect.png)
