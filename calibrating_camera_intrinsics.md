@@ -36,6 +36,7 @@ find . -name '*.pgm' | gawk 'BEGIN{ a=1 }{ printf "mv \"%s\" %04d.pgm\n", $0, a+
 ## Calibration
 
 * Copy images to the OCamlib workspace
+* Calibrate as described in the [ocamlib tutorial](https://sites.google.com/site/scarabotix/ocamcalib-toolbox)
 * Default checkerboard size is  25.25mm
 * Number of checkers is 7/5
 * Run Calibration once
